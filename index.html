@@ -12,12 +12,13 @@
   <header>
     <div class="header-bar">
       <!-- Centered LOGO Box -->
-      <div class="logo-box">LOGO</div>
+      <div class="logo-box"></div>
 
       <!-- Hamburger Button -->
-      <button class="hamburger-btn" id="menu-btn" aria-label="Toggle navigation">
+     <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+      <label for="menu-toggle" class="hamburger-btn" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
-      </button>
+      </label>
     </div>
 
     <!-- Toggleable Navigation -->
@@ -38,20 +39,45 @@
     </div>
 
     <!-- ==================== HERO SLIDESHOW ==================== -->
-    <section id="slideshow" class="hero-slideshow">
-      <div class="hero-slide active"><h2 class="hero-slide-title">SLIDE SHOW</h2></div>
-      <div class="hero-slide"><h2 class="hero-slide-title">TRADITIONAL COLLECTION</h2></div>
-      <div class="hero-slide"><h2 class="hero-slide-title">DIGITAL ARCHIVE</h2></div>
+   <section id="slideshow" class="hero-slideshow">
+      
+       <a href="featured.html" class="hero-slide active">
+        <img src="" alt="Featured Artwork">
+        <div class="slide-caption">
+          <h2 class="hero-slide-title">SLIDE SHOW</h2>
+          <span class="slide-cta">View Gallery &rarr;</span>
+        </div>
+      </a>
+
+       <a href="traditional.html" class="hero-slide">
+        <img src="" alt="Traditional Collection">
+        <div class="slide-caption">
+          <h2 class="hero-slide-title">TRADITIONAL COLLECTION</h2>
+          <span class="slide-cta">View Gallery &rarr;</span>
+        </div>
+      </a>
+
+    <a href="digital.html" class="hero-slide">
+        <img src="" alt="Digital Archive">
+        <div class="slide-caption">
+          <h2 class="hero-slide-title">DIGITAL ARCHIVE</h2>
+          <span class="slide-cta">View Gallery &rarr;</span>
+        </div>
+      </a>
 
       <button class="hero-nav prev" id="hero-prev" aria-label="Previous Slide">&#8249;</button>
       <button class="hero-nav next" id="hero-next" aria-label="Next Slide">&#8250;</button>
     </section>
 
     <!-- ==================== ABOUT ME SECTION ==================== -->
-    <section id="about" class="about-section">
+  <section id="about" class="about-section">
       <div class="about-left">
         <h2>ABOUT<br>ME</h2>
-        <div class="about-text-box"><p>text box</p></div>
+            <div class="about-text-box">
+          <p>
+            I am a graphic designer and artist focused on typography, editorial layout, and visual storytelling. My work bridges traditional illustration and modern digital design, exploring how structure, texture, and type come together to communicate clear ideas.
+          </p>
+        </div>
       </div>
 
       <div class="headshot-container">
@@ -72,10 +98,5 @@
     </div>
   </footer>
 
-
-  <!-- ==================== JAVASCRIPT ==================== -->
-  <script>
-   
-  </script>
 </body>
 </html>
