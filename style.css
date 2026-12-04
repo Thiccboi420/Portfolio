@@ -185,8 +185,14 @@ nav.open { max-height: 200px; padding: 20px 0; border-bottom: 1px solid #dcdad4;
 /* ------------------------------------------------------------------
    5. FOOTER
    ------------------------------------------------------------------ */
+footer { margin-top: auto; border-top: 1px solid #dcdad4; padding: 20px 0; background: #ece9e2; }
 
-
-/* ------------------------------------------------------------------
-   6. JAVA 
-   ------------------------------------------------------------------ */
+.footer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  color: #777;
+  text-transform: uppercase;
+}
